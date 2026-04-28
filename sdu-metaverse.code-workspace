@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "sdu-workroom-api",
+			"path": "../../../School/10_Semester/Metaverse/sdu-workroom-api"
+		},
+		{
+			"name": "ESP32WorkroomClient",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
