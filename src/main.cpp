@@ -4,18 +4,7 @@
 #include <TinyGPSPlus.h>
 #include <HardwareSerial.h>
 #include <time.h>
-
-// WiFi Configuration
-const char *ssid = "";
-const char *password = "";
-
-// API Configuration
-// NOTE: localhost won't work on ESP32 - use your computer's local IP address instead
-// Find your IP: Open PowerShell and run: ipconfig
-// Look for "IPv4 Address" under your WiFi adapter (usually 192.168.x.x or 10.0.x.x)
-const char *api_host = "";  // CHANGE THIS to your computer's local IP
-const int api_port = 8000;
-const char *api_base_url = "";  // CHANGE THIS to http://YOUR_IP:8000
+#include "../credentials.h"
 
 // Device Configuration
 const int gadget_id = 2;  // Change to your gadget/device ID
